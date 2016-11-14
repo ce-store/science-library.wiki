@@ -1,1 +1,1 @@
-Welcome to the science-library wiki!
+View the Complete Installation Guide [here](https://github.com/ce-store/science-library/wiki/Complete-Installation-Guide).

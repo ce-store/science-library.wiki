@@ -2,7 +2,9 @@
 2. [Populate CE-Store with Science Library data](https://github.com/ce-store/science-library/wiki/Complete-Installation-Guide#populate-ce-store-with-science-library-data)
 3. [Install Science Library](https://github.com/ce-store/science-library/wiki/Complete-Installation-Guide#install-science-library-on-new-server)
 
-# Installing CE-Store on new server
+These instructions assume you're starting with a new server. If you already have completed some of the steps, eg. already installed Java, feel free to skip those steps.
+
+# Installing CE-Store
 > Example code provided for an Ubuntu server
 
 ### Install Requirements
@@ -58,7 +60,7 @@
   CE-Store should be available on `<YOUR-SERVER>:8080/ce-store`
 
 # Populate CE-Store with Science Library data
-> Example code provided for Ubuntu server
+> Example code provided for an Ubuntu server
 
 * Clone sample data from Science Library Data
 
@@ -68,8 +70,8 @@
 
 ... TODO
 
-# Install Science Library on new server
-> Example code provided for Ubuntu server
+# Install Science Library
+> Example code provided for an Ubuntu server
 
 ### Install Requirements
 

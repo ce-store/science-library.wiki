@@ -113,10 +113,10 @@ These instructions assume you're starting with a new server. If you already have
 
   The Science Library should be available on `<YOUR-SERVER>:3000`
 
-  View running processes
+  To view running processes:
 
   `forever list`
 
-  Stop running process
+  To stop running process:
 
   `forever stop <ID|UID|PID>`

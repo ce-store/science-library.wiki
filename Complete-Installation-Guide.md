@@ -1,6 +1,6 @@
-1. [Install CE-Store](https://github.com/ce-store/science-library/wiki#installing-ce-store-on-new-server)
-2. [Populate CE-Store with Science Library data](https://github.com/ce-store/science-library/wiki#populate-ce-store-with-science-library-data)
-3. [Install Science Library](https://github.com/ce-store/science-library/wiki#install-science-library-on-new-server)
+1. [Install CE-Store](https://github.com/ce-store/science-library/wiki/Complete-Installation-Guide#installing-ce-store-on-new-server)
+2. [Populate CE-Store with Science Library data](https://github.com/ce-store/science-library/wiki/Complete-Installation-Guide#populate-ce-store-with-science-library-data)
+3. [Install Science Library](https://github.com/ce-store/science-library/wiki/Complete-Installation-Guide#install-science-library-on-new-server)
 
 # Installing CE-Store on new server
 > Example code provided for an Ubuntu server

@@ -62,6 +62,8 @@ These instructions assume you're starting with a new server. If you already have
 # Populate CE-Store with Science Library data
 > Example code provided for an Ubuntu server
 
+  If you already have data hosted elsewhere you can skip to the last step and load it straight into the Engineering Panel using its URL.
+
 * Clone sample data from Science Library Data
 
   `git clone https://github.com/ce-store/sl-data.git`

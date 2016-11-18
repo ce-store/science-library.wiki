@@ -66,9 +66,62 @@ These instructions assume you're starting with a new server. If you already have
 
   `git clone https://github.com/ce-store/sl-data.git`
 
-* Go to CE-Store Engineering panel (`YOUR_SERVER:8080/ce-store/ui`)
+* Move the SL-Data CE folder into the CE-Store CE directory.
 
-... TODO
+  SL-Data CE is stored in `sl-data/WebContent/ce`
+
+  CE in the CE-Store is stored in `ce-store/src/main/webapp/ce`
+
+  You will need to create a directory in the CE-Store CE directory for the SL-Data to live
+
+  `mkdir ce-store/src/main/webapp/ce/sl-data`
+
+  Then move the CE into the newly created folder
+
+  `mv sl-data/WebContent/ce ce-store/src/main/webapp/ce/sl-data`
+
+  Finally we need to set the CE root so the store knows where to base the relative URLs off
+
+  `vi ce-store/src/main/webapp/ce/sl-data/ce/cmd/load_cached.cecmd`
+
+  Add this line to the `load_cached` command file after the store reset command:
+
+  `perform set 'ce root' to '<YOUR_SERVER>:8080/ce-store/ce/'.`
+
+  `load_cached.cecmd` should look like this:
+
+  ```
+  perform reset store with starting uid '1'.
+
+  perform set 'ce root' to '<YOUR_SERVER>:8080/ce-store/ce/'.
+
+  -- Load the models
+  perform load sentences from url '/sl-data/ce/cmd/all_models.cecmd'.
+
+  -- Load the generated facts
+  perform load sentences from url '/sl-data/ce/cmd/all_facts_generated.cecmd'.
+
+  -- (Run the rules) - Load the cached data
+  perform load sentences from url '/sl-data/ce/cmd/all_cached_rules.cecmd'.
+  ```
+
+* Load the data into the to CE-Store 
+
+  Go to the Engineering panel at (`YOUR_SERVER:8080/ce-store/ui`)
+
+  Click 'Add CE' in the left panel, under 'Add CE from URL' select 'Specify URL...'
+
+  A popup window should appear to specify the command file you want to load
+
+  Enter `./ce/sl-data/ce/cmd/load_cached.cecmd` and click 'Okay'
+
+  It may take a while to load the data, but you should get a pop up saying:
+
+  ```
+  Result of CE sentence loading:
+   66 commands executed
+   127503 valid sentences
+  ``` 
 
 # Install Science Library
 > Example code provided for an Ubuntu server
@@ -98,6 +151,17 @@ These instructions assume you're starting with a new server. If you already have
 * Update URL home and server endpoints in `app/services/urls.js` to your server's URL
 
   `vi app/scripts/services/urls.js`
+
+  It should look like this:
+
+  ```
+  angular.module('itapapersApp')
+
+  .constant('urls', {
+    home: '<YOUR_SERVER>:8080',
+    server: '<YOUR_SERVER>:8080',
+    ...
+  ```
 
 * Set environment to production
 

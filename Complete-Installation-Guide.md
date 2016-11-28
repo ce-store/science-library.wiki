@@ -72,15 +72,15 @@ These instructions assume you're starting with a new server. If you already have
 
   SL-Data CE is stored in `sl-data/WebContent/ce`
 
-  CE in the CE-Store is stored in `ce-store/src/main/webapp/ce`
+  CE in the CE-Store is stored in `ce-store/src/main/webapp`
 
-  You will need to create a directory in the CE-Store CE directory for the SL-Data to live
+  You will need to create a directory in the CE-Store webapp directory for the SL-Data to live
 
-  `mkdir ce-store/src/main/webapp/ce/sl-data`
+  `mkdir ce-store/src/main/webapp/sl-data`
 
   Then move the CE into the newly created folder
 
-  `mv sl-data/WebContent/ce ce-store/src/main/webapp/ce/sl-data`
+  `mv sl-data/WebContent/ce ce-store/src/main/webapp/sl-data`
 
   Finally we need to set the CE root so the store knows where to base the relative URLs off
 
@@ -88,14 +88,14 @@ These instructions assume you're starting with a new server. If you already have
 
   Add this line to the `load_cached` command file after the store reset command:
 
-  `perform set 'ce root' to '<YOUR_SERVER>:8080/ce-store/ce/'.`
+  `perform set 'ce root' to '<YOUR_SERVER>:8080/ce-store/'.`
 
   `load_cached.cecmd` should look like this:
 
   ```
   perform reset store with starting uid '1'.
 
-  perform set 'ce root' to '<YOUR_SERVER>:8080/ce-store/ce/'.
+  perform set 'ce root' to '<YOUR_SERVER>:8080/ce-store/'.
 
   -- Load the models
   perform load sentences from url '/sl-data/ce/cmd/all_models.cecmd'.
@@ -115,7 +115,7 @@ These instructions assume you're starting with a new server. If you already have
 
   A popup window should appear to specify the command file you want to load
 
-  Enter `./ce/sl-data/ce/cmd/load_cached.cecmd` and click 'Okay'
+  Enter `./sl-data/ce/cmd/load_cached.cecmd` and click 'Okay'
 
   It may take a while to load the data, but you should get a pop up saying:
 

@@ -125,6 +125,8 @@ These instructions assume you're starting with a new server. If you already have
    127503 valid sentences
   ``` 
 
+  If you get a file not found error, try restarting the CE-Store
+
 # Install Science Library
 > Example code provided for an Ubuntu server
 

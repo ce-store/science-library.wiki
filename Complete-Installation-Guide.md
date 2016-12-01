@@ -84,7 +84,7 @@ These instructions assume you're starting with a new server. If you already have
 
   Finally we need to set the CE root so the store knows where to base the relative URLs off
 
-  `vi ce-store/src/main/webapp/ce/sl-data/ce/cmd/load_cached.cecmd`
+  `vi ce-store/src/main/webapp/sl-data/ce/cmd/load_cached.cecmd`
 
   Add this line to the `load_cached` command file after the store reset command:
 
